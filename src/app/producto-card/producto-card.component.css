@@ -1,0 +1,10 @@
+.card {
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fff;
+  max-width: 420px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+.card h3 { margin: 0 0 6px 0; }
+.price { font-weight: 600; margin-top: 6px; }
